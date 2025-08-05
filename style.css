@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 10;
+  background-color: #f8f8f8;
+}
+
+header {
+  background-color: #007e8a;
+  padding: 90px;
+  color: rgb(194, 57, 26);
+  text-align: left;
+  background-image: url('imagesmedanta/hospital3.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: right center;
+}
+
+nav {
+  background-color: #004d4d;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  background-color: white;
+}
+
+footer {
+  background-color: #007e8a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.myimg {
+  width: 30%;
+  height: auto;
+}
+
+.doctor-img {
+  border: 4px solid #dcd8d8;
+  border-radius: 30px;
+  padding: 4px;
+  box-shadow: 0 2px 8px rgba(3, 3, 3, 0.1);
+}
+
+.doctor-img1 {
+  border: 2px solid rgb(204, 201, 201);
+  border-radius: 30px;
+  padding: 5px;
+  box-shadow: 0 2px 8px rgba(3, 3, 3, 0.1);
+  background-color: rgb(23, 57, 68);
+  width: 50%;
+  height: 400px;
+}
+
+.img-row {
+  display: flex;
+  gap: 20px; /* space between images */
+  align-items: center;
+  justify-content: center;
+}
+
+.img-row1 {
+  display: flex;
+  gap: 40px; /* space between images */
+  align-items: center;
+  justify-content: center;
+}
